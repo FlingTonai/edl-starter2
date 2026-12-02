@@ -55,7 +55,7 @@ function App() {
   if (error) {
     return (
       <div className="error">
-        <h2>Err de Connexion</h2>
+        <h2>Erreur de Connexion</h2>
         <p>Impossible de se connecter au backend.</p>
         <p>Démarrez le backend: <code>cd backend && uv run uvicorn src.app:app --reload</code></p>
       </div>
