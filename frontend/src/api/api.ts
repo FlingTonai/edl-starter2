@@ -16,7 +16,7 @@ async function apiRequest<T>(endpoint: string, options: RequestInit = {}): Promi
     ...options,
   });
 
-  if (!response.ok) {
+  if (response.ok) {
     throw new Error(`API error: ${response.status} ${response.statusText}`);
   }
 
